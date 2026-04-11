@@ -1,5 +1,44 @@
-/* Breakpoints — keep layout tweaks in one place */
-@media (max-width: 560px) {
+/* Breakpoints — layout tweaks for phones, short viewports, safe areas */
+
+@media (max-width: 640px) {
+  html {
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .desk {
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 100dvh;
+    padding-top: max(12px, env(safe-area-inset-top));
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
+    padding-left: max(10px, env(safe-area-inset-left));
+    padding-right: max(10px, env(safe-area-inset-right));
+  }
+
+  .ipad-bezel {
+    width: 100%;
+    max-width: min(1080px, 100%);
+    padding: 8px;
+    border-radius: 22px;
+  }
+
+  /* Let the “screen” grow with content instead of a fixed 4:3 box that clips widgets */
+  .ipad-screen {
+    aspect-ratio: auto;
+    max-height: none;
+  }
+
+  .screen-inner {
+    height: auto;
+    min-height: 0;
+  }
+
   .widget-bento {
     grid-template-columns: 1fr;
     grid-template-areas:
@@ -40,6 +79,14 @@
     line-height: 1.25;
   }
 
+  .hello-widget h1.hello-typewriter {
+    overflow-wrap: anywhere;
+  }
+
+  .tagline {
+    max-width: none;
+  }
+
   .icon--sm {
     width: 40px;
     height: 40px;
@@ -48,6 +95,23 @@
   .icon--sm svg {
     width: 18px;
     height: 18px;
+  }
+
+  /* Comfortable tap targets (approx. 44px) */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 0.78rem;
+  }
+
+  .dock {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 8px;
+    padding: 10px 12px;
   }
 }
 
