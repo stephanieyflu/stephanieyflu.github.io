@@ -1,0 +1,191 @@
+/* Widget grid, cards, chips */
+.widget-kicker,
+.sticky-label,
+.sparkle-title,
+.now-kicker {
+  margin: 0 0 8px;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.widget-bento {
+  display: grid;
+  grid-template-columns: 1.2fr 0.95fr;
+  grid-template-areas:
+    "hello clock"
+    "sticky sticky"
+    "sparkles now";
+  gap: clamp(10px, 1.8vmin, 14px);
+  flex: 1;
+  align-content: start;
+  min-height: 0;
+  margin-bottom: 8px;
+}
+
+.hello-widget {
+  grid-area: hello;
+  padding: clamp(14px, 2.4vmin, 20px) clamp(14px, 2.4vmin, 22px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.widget-kicker {
+  margin-bottom: 8px;
+}
+
+.hello-widget h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.1rem, 2.2vmin + 0.5rem, 1.45rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.tagline {
+  margin: 0;
+  font-size: clamp(0.72rem, 1vmin + 0.5rem, 0.8125rem);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink-soft);
+  max-width: 34ch;
+}
+
+.clock-widget {
+  grid-area: clock;
+  padding: clamp(12px, 2vmin, 16px) clamp(14px, 2vmin, 18px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.mini-time {
+  display: block;
+  font-size: clamp(1.25rem, 2.8vmin + 0.4rem, 1.65rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+
+.mini-date {
+  margin: 0 0 8px;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.clock-sub {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+}
+
+.widget-sticky {
+  grid-area: sticky;
+  padding: 14px 16px 16px;
+  background: rgba(255, 252, 253, 0.9);
+  border: 1px solid rgba(255, 235, 240, 0.9);
+}
+
+.sticky-label {
+  margin-bottom: 10px;
+}
+
+.sticky-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sticky-list li {
+  margin: 0;
+  font-size: 0.7rem;
+  line-height: 1.45;
+  font-weight: 400;
+  color: var(--ink);
+  padding-left: 10px;
+  border-left: 1px solid var(--accent-soft);
+}
+
+.widget-sparkles {
+  grid-area: sparkles;
+  padding: 14px 16px 16px;
+}
+
+.sparkle-title {
+  margin-bottom: 10px;
+}
+
+.widget-now {
+  grid-area: now;
+  padding: 14px 16px 16px;
+}
+
+.now-kicker {
+  margin-bottom: 10px;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid var(--line-hair);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.chip:hover {
+  background: #fff;
+  border-color: rgba(196, 154, 173, 0.35);
+  transform: translateY(-1px);
+}
+
+.chip:active {
+  transform: translateY(0);
+}
+
+.chip:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.chip.chip--tag {
+  cursor: default;
+  user-select: none;
+}
+
+.chip.chip--tag:hover {
+  background: rgba(255, 250, 252, 0.95);
+  border-color: var(--line-hair);
+  transform: none;
+}

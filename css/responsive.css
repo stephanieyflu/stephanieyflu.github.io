@@ -1,0 +1,64 @@
+/* Breakpoints — keep layout tweaks in one place */
+@media (max-width: 560px) {
+  .widget-bento {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "hello"
+      "clock"
+      "sticky"
+      "sparkles"
+      "now";
+  }
+
+  .clock-widget {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .clock-widget .mini-time,
+  .clock-widget .mini-date {
+    margin-bottom: 0;
+  }
+
+  .clock-sub {
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  .status-right {
+    display: none;
+  }
+
+  .status-center {
+    font-size: 0.7rem;
+    max-width: 58vw;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .icon--sm {
+    width: 40px;
+    height: 40px;
+  }
+
+  .icon--sm svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-height: 640px) {
+  .ipad-screen {
+    max-height: none;
+    aspect-ratio: auto;
+    min-height: 520px;
+  }
+
+  body {
+    overflow: auto;
+  }
+}

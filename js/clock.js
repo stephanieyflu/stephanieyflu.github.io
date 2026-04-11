@@ -1,0 +1,39 @@
+import { DOM_IDS, CLOCK_INTERVAL_MS } from "./config.js";
+import { greetingForHour } from "./greetings.js";
+
+function setTextAndDatetime(el, text, iso) {
+  if (!el) return;
+  el.textContent = text;
+  el.setAttribute("datetime", iso);
+}
+
+export function updateClock() {
+  const now = new Date();
+  const iso = now.toISOString();
+
+  const time = now.toLocaleTimeString([], {
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true,
+  });
+
+  const date = now.toLocaleDateString([], {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+  });
+
+  setTextAndDatetime(document.getElementById(DOM_IDS.clock), time, iso);
+  setTextAndDatetime(document.getElementById(DOM_IDS.widgetTime), time, iso);
+
+  const dateEl = document.getElementById(DOM_IDS.widgetDate);
+  if (dateEl) dateEl.textContent = date;
+
+  const greetEl = document.getElementById(DOM_IDS.greeting);
+  if (greetEl) greetEl.textContent = greetingForHour(now.getHours());
+}
+
+export function startClock() {
+  updateClock();
+  return setInterval(updateClock, CLOCK_INTERVAL_MS);
+}

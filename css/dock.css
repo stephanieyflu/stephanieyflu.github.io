@@ -1,0 +1,100 @@
+/* Dock bar + app icon tiles */
+.icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-icon);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  position: relative;
+  box-shadow:
+    0 2px 8px rgba(74, 63, 69, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.icon svg {
+  position: relative;
+  z-index: 1;
+  width: 21px;
+  height: 21px;
+}
+
+.icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.icon--sm {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+}
+
+.icon--sm svg {
+  width: 20px;
+  height: 20px;
+}
+
+.linkedin {
+  background: linear-gradient(160deg, #e9d2dc 0%, #c49aad 100%);
+}
+
+.github {
+  background: linear-gradient(160deg, #e4dff2 0%, #a898c8 100%);
+}
+
+.mail {
+  background: linear-gradient(160deg, #f0dce8 0%, #d4a8c0 100%);
+}
+
+.resume {
+  background: linear-gradient(160deg, #e0e8f4 0%, #9eb0d4 100%);
+}
+
+.dock-app {
+  text-decoration: none;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.dock-wrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 6px;
+  flex-shrink: 0;
+}
+
+.glass-dock {
+  background: rgba(255, 255, 255, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  box-shadow: var(--shadow-dock);
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+}
+
+.dock {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vmin, 14px);
+  padding: 10px 16px;
+}
+
+.dock-app:hover {
+  transform: translateY(-2px);
+}
+
+.dock-app:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.dock-app:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
