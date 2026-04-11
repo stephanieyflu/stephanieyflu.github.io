@@ -25,9 +25,13 @@ export function updateClock() {
 
   setTextAndDatetime(document.getElementById(DOM_IDS.clock), time, iso);
   setTextAndDatetime(document.getElementById(DOM_IDS.widgetTime), time, iso);
+  setTextAndDatetime(document.getElementById(DOM_IDS.lockTime), time, iso);
 
   const dateEl = document.getElementById(DOM_IDS.widgetDate);
   if (dateEl) dateEl.textContent = date;
+
+  const lockDateEl = document.getElementById(DOM_IDS.lockDate);
+  if (lockDateEl) lockDateEl.textContent = date;
 
   const greetEl = document.getElementById(DOM_IDS.greeting);
   if (greetEl) greetEl.textContent = greetingForHour(now.getHours());

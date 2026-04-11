@@ -24,7 +24,11 @@ body {
   height: 100%;
   font-family: var(--font);
   font-feature-settings: "ss01" on;
-  background: var(--bezel-inner);
+  background:
+    radial-gradient(ellipse 100% 85% at 50% -10%, rgba(255, 248, 252, 0.95) 0%, transparent 55%),
+    radial-gradient(ellipse 80% 60% at 100% 50%, rgba(232, 220, 245, 0.6) 0%, transparent 45%),
+    radial-gradient(ellipse 70% 50% at 0% 80%, rgba(255, 228, 235, 0.5) 0%, transparent 45%),
+    linear-gradient(165deg, #f3f0f8 0%, #ebe4f4 40%, #e5dff2 100%);
   color: var(--ink);
   overflow: hidden;
 }

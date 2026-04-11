@@ -13,10 +13,38 @@
 <body>
   <div class="desk">
     <div class="ipad-bezel">
-      <div class="ipad-screen">
+      <div class="ipad-screen" id="ipad-screen">
         <div class="wallpaper" aria-hidden="true"></div>
 
-        <main class="screen-inner">
+        <div
+          class="lock-screen"
+          id="lock-screen"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="lock-hint"
+          aria-describedby="lock-sr-help"
+        >
+          <div class="lock-screen__inner">
+            <div class="lock-screen__hero">
+              <time class="lock-screen__time" id="lock-time" datetime="">9:41</time>
+              <p class="lock-screen__date" id="lock-date">Friday, April 10</p>
+            </div>
+            <div class="lock-screen__hint-wrap">
+              <div class="lock-screen__chevrons" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <p class="lock-screen__hint" id="lock-hint">Swipe up to unlock</p>
+            </div>
+          </div>
+          <p id="lock-sr-help" class="lock-screen__sr">
+            Swipe upward on this screen with one finger, or click and drag upward, to open the home screen.
+          </p>
+          <div class="lock-screen__bar" aria-hidden="true"></div>
+        </div>
+
+        <main class="screen-inner" id="home-screen" inert>
           <header class="status-bar">
             <div class="status-left">
               <time id="clock" datetime="">9:41</time>
@@ -42,13 +70,48 @@
               <p class="clock-sub" id="widget-greeting" aria-live="polite">have a lovely day</p>
             </article>
 
-            <article class="widget glass widget-sticky" aria-label="Experience">
+            <article class="widget glass widget-sticky widget-experience" aria-label="Experience">
               <p class="sticky-label">experience</p>
-              <ul class="sticky-list">
-                <li>Research Intern at the University of Osaka</li>
-                <li>Co-op Analyst at Birch Hill Equity Partners, Data Science &amp; Strategy</li>
-                <li>Data Science Intern at Pratt &amp; Whitney Canada, Digital Engine Services</li>
-              </ul>
+              <div class="exp-gallery-scroller">
+                <div class="exp-gallery" role="list">
+                  <figure class="exp-card exp-card--osaka" role="listitem">
+                    <div class="exp-card__frame">
+                      <div class="exp-card__photo" aria-hidden="true">🌸</div>
+                    </div>
+                    <figcaption class="exp-card__caption">
+                      <span class="exp-card__title">Research Intern</span>
+                      <span class="exp-card__detail">University of Osaka</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="exp-card exp-card--finance" role="listitem">
+                    <div class="exp-card__frame">
+                      <div class="exp-card__photo" aria-hidden="true">📊</div>
+                    </div>
+                    <figcaption class="exp-card__caption">
+                      <span class="exp-card__title">Co-op Analyst</span>
+                      <span class="exp-card__detail">Birch Hill Equity Partners · Data &amp; Strategy</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="exp-card exp-card--ribbit" role="listitem">
+                    <div class="exp-card__frame">
+                      <div class="exp-card__photo" aria-hidden="true">🐸</div>
+                    </div>
+                    <figcaption class="exp-card__caption">
+                      <span class="exp-card__title">Business Development &amp; Operations Intern</span>
+                      <span class="exp-card__detail">Ribbit</span>
+                    </figcaption>
+                  </figure>
+                  <figure class="exp-card exp-card--pwc" role="listitem">
+                    <div class="exp-card__frame">
+                      <div class="exp-card__photo" aria-hidden="true">✈️</div>
+                    </div>
+                    <figcaption class="exp-card__caption">
+                      <span class="exp-card__title">Data Science Intern</span>
+                      <span class="exp-card__detail">Pratt &amp; Whitney Canada · Digital Engine Services</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
             </article>
 
             <article class="widget glass widget-sparkles" aria-label="Little joys">

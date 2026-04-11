@@ -18,16 +18,16 @@
     "hello clock"
     "sticky sticky"
     "sparkles now";
-  gap: clamp(10px, 1.8vmin, 14px);
+  gap: clamp(8px, 1.4vmin, 11px);
   flex: 1;
   align-content: start;
   min-height: 0;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .hello-widget {
   grid-area: hello;
-  padding: clamp(14px, 2.4vmin, 20px) clamp(14px, 2.4vmin, 22px);
+  padding: clamp(12px, 2vmin, 18px) clamp(12px, 2.2vmin, 20px);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -57,7 +57,7 @@
 
 .clock-widget {
   grid-area: clock;
-  padding: clamp(12px, 2vmin, 16px) clamp(14px, 2vmin, 18px);
+  padding: clamp(10px, 1.8vmin, 14px) clamp(12px, 2vmin, 16px);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -93,50 +93,31 @@
 
 .widget-sticky {
   grid-area: sticky;
-  padding: 14px 16px 16px;
+  padding: 10px 14px 12px;
   background: rgba(255, 252, 253, 0.9);
   border: 1px solid rgba(255, 235, 240, 0.9);
 }
 
 .sticky-label {
-  margin-bottom: 10px;
-}
-
-.sticky-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.sticky-list li {
-  margin: 0;
-  font-size: 0.7rem;
-  line-height: 1.45;
-  font-weight: 400;
-  color: var(--ink);
-  padding-left: 10px;
-  border-left: 1px solid var(--accent-soft);
+  margin-bottom: 8px;
 }
 
 .widget-sparkles {
   grid-area: sparkles;
-  padding: 14px 16px 16px;
+  padding: 10px 14px 12px;
 }
 
 .sparkle-title {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .widget-now {
   grid-area: now;
-  padding: 14px 16px 16px;
+  padding: 10px 14px 12px;
 }
 
 .now-kicker {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .chip-row {

@@ -1,0 +1,142 @@
+/* Experience — single gallery, flex-wrap so cards flow to new rows with even spacing */
+.widget-experience {
+  padding: 8px 10px 10px;
+  min-width: 0;
+  align-self: start;
+}
+
+.widget-experience .sticky-label {
+  margin: 0 0 8px;
+}
+
+.exp-gallery-scroller {
+  margin: 0 -2px;
+  padding: 2px 2px 0;
+  min-width: 0;
+}
+
+.exp-gallery {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 16px 20px;
+}
+
+.exp-card {
+  flex: 0 1 100px;
+  min-width: 0;
+  width: 100px;
+  max-width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.exp-card__frame {
+  width: 100%;
+  padding: 5px 5px 6px;
+  background: linear-gradient(165deg, #fffefb 0%, #f6f4f0 100%);
+  border-radius: 5px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 1) inset,
+    0 2px 8px rgba(74, 63, 69, 0.07),
+    0 1px 2px rgba(74, 63, 69, 0.04);
+  transition: transform 0.15s ease;
+}
+
+.exp-card:hover .exp-card__frame {
+  transform: translateY(-1px);
+}
+
+.exp-card:nth-child(4n + 1) .exp-card__frame {
+  transform: rotate(-1.2deg);
+}
+
+.exp-card:nth-child(4n + 2) .exp-card__frame {
+  transform: rotate(0.8deg);
+}
+
+.exp-card:nth-child(4n + 3) .exp-card__frame {
+  transform: rotate(-0.6deg);
+}
+
+.exp-card:nth-child(4n + 4) .exp-card__frame {
+  transform: rotate(0.5deg);
+}
+
+.exp-card:hover:nth-child(4n + 1) .exp-card__frame,
+.exp-card:hover:nth-child(4n + 2) .exp-card__frame,
+.exp-card:hover:nth-child(4n + 3) .exp-card__frame,
+.exp-card:hover:nth-child(4n + 4) .exp-card__frame {
+  transform: translateY(-1px) rotate(0deg);
+}
+
+.exp-card__photo {
+  width: 100%;
+  height: 52px;
+  border-radius: 3px;
+  display: grid;
+  place-items: center;
+  font-size: 1.28rem;
+  line-height: 1;
+}
+
+.exp-card--osaka .exp-card__photo {
+  background: linear-gradient(145deg, #ffd6e8 0%, #f0b8d4 100%);
+}
+
+.exp-card--finance .exp-card__photo {
+  background: linear-gradient(145deg, #dce8d4 0%, #b8d0b0 100%);
+}
+
+.exp-card--pwc .exp-card__photo {
+  background: linear-gradient(145deg, #d0e4f8 0%, #98c0e8 100%);
+}
+
+.exp-card--ribbit .exp-card__photo {
+  background: linear-gradient(145deg, #d4f0e4 0%, #7ec9a8 55%, #5ab88a 100%);
+}
+
+.exp-card__caption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  text-align: center;
+}
+
+.exp-card__title {
+  font-size: 0.54rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.exp-card__detail {
+  font-size: 0.5rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--ink-soft);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-card__frame {
+    transition: none;
+  }
+
+  .exp-card:hover .exp-card__frame {
+    transform: none;
+  }
+}

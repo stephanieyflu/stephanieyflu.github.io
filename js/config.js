@@ -7,6 +7,11 @@ export const DOM_IDS = {
   widgetTime: "widget-time",
   widgetDate: "widget-date",
   greeting: "widget-greeting",
+  lockTime: "lock-time",
+  lockDate: "lock-date",
+  lockScreen: "lock-screen",
+  homeScreen: "home-screen",
+  ipadScreen: "ipad-screen",
 };
 
 /** Clock refresh interval in ms */

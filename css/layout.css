@@ -5,27 +5,31 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(20px, 5vmin, 48px);
-  background: radial-gradient(ellipse 100% 80% at 50% 0%, #252028 0%, var(--bezel-inner) 55%);
+  padding: clamp(16px, 4vmin, 40px);
+  background:
+    radial-gradient(ellipse 100% 85% at 50% -10%, rgba(255, 248, 252, 0.95) 0%, transparent 55%),
+    radial-gradient(ellipse 80% 60% at 100% 50%, rgba(232, 220, 245, 0.6) 0%, transparent 45%),
+    radial-gradient(ellipse 70% 50% at 0% 80%, rgba(255, 228, 235, 0.5) 0%, transparent 45%),
+    linear-gradient(165deg, #f3f0f8 0%, #ebe4f4 40%, #e5dff2 100%);
 }
 
 .ipad-bezel {
-  width: min(800px, 100%);
-  padding: 10px;
-  border-radius: 26px;
-  background: linear-gradient(165deg, #3a3438 0%, #252226 50%, #1a181b 100%);
+  width: min(940px, 98vw);
+  padding: 11px;
+  border-radius: 28px;
+  background: linear-gradient(165deg, #4a454e 0%, #35333a 38%, #252428 100%);
   box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.04),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 32px 64px rgba(0, 0, 0, 0.45),
-    0 12px 24px rgba(0, 0, 0, 0.25);
+    0 0 0 1px rgba(255, 255, 255, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 28px 56px rgba(80, 60, 100, 0.18),
+    0 12px 28px rgba(60, 45, 75, 0.12);
 }
 
 .ipad-screen {
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
-  max-height: min(78vh, 700px);
+  max-height: min(86vh, 820px);
   border-radius: 18px;
   overflow: hidden;
   isolation: isolate;
@@ -61,7 +65,7 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  padding: clamp(12px, 2.2vmin, 18px) clamp(14px, 2.5vmin, 22px) clamp(12px, 2vmin, 18px);
+  padding: clamp(10px, 1.8vmin, 16px) clamp(12px, 2.2vmin, 20px) clamp(10px, 1.6vmin, 14px);
 }
 
 .status-bar {
@@ -69,7 +73,7 @@
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 8px;
-  padding: 0 2px 12px;
+  padding: 0 2px 8px;
   font-weight: 500;
   font-size: 0.72rem;
   letter-spacing: 0.03em;
