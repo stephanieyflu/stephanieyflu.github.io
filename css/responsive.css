@@ -1,8 +1,14 @@
 /* Breakpoints — layout tweaks for phones, short viewports, safe areas */
 
 @media (max-width: 640px) {
+  /*
+   * Bottom clearance: env(safe-area-inset-bottom) needs viewport-fit=cover in HTML.
+   * Extra padding beyond safe-area keeps the dock clear of mobile browser bottom bars
+   * (Chrome/Safari toolbars are not part of safe-area).
+   */
   html {
     overflow-x: hidden;
+    scroll-padding-bottom: max(52px, calc(env(safe-area-inset-bottom, 0px) + 36px));
   }
 
   body {
@@ -14,11 +20,13 @@
   .desk {
     align-items: flex-start;
     justify-content: center;
+    min-height: 100vh;
     min-height: 100dvh;
-    padding-top: max(12px, env(safe-area-inset-top));
-    padding-bottom: max(20px, env(safe-area-inset-bottom));
-    padding-left: max(10px, env(safe-area-inset-left));
-    padding-right: max(10px, env(safe-area-inset-right));
+    padding-top: max(12px, env(safe-area-inset-top, 0px));
+    /* Safe area + buffer so the device frame / dock never sit under the home indicator or browser UI */
+    padding-bottom: max(48px, calc(env(safe-area-inset-bottom, 0px) + 32px));
+    padding-left: max(10px, env(safe-area-inset-left, 0px));
+    padding-right: max(10px, env(safe-area-inset-right, 0px));
   }
 
   .ipad-bezel {
@@ -37,6 +45,12 @@
   .screen-inner {
     height: auto;
     min-height: 0;
+    /* Slightly more room above the rounded screen corner; outer .desk padding clears the OS / browser */
+    padding: clamp(11px, 2vmin, 18px) clamp(12px, 2.4vmin, 20px) 20px;
+  }
+
+  .dock-wrap {
+    padding-bottom: 4px;
   }
 
   .widget-bento {
