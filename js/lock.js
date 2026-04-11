@@ -33,6 +33,7 @@ export function initLockScreen() {
     homeShown = true;
     ipad.classList.add("is-unlocked");
     lock.hidden = true;
+    window.dispatchEvent(new CustomEvent("ipad-unlock", { bubbles: true }));
   }
 
   function revealHomeSoon() {

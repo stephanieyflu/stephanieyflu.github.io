@@ -1,0 +1,273 @@
+/* Motion flourishes + easter-egg hooks (loaded after layout/dock) */
+
+/* Wallpaper: parallax + gentle breathing (variables set in ipad-fx.js) */
+.wallpaper {
+  --fx-x: 0px;
+  --fx-y: 0px;
+  transform: translate(var(--fx-x), var(--fx-y)) scale(1.06);
+  transform-origin: center center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wallpaper {
+    animation: wallpaper-breathe 18s ease-in-out infinite;
+  }
+
+  @keyframes wallpaper-breathe {
+    0%,
+    100% {
+      filter: saturate(1) brightness(1);
+    }
+    50% {
+      filter: saturate(1.06) brightness(1.02);
+    }
+  }
+}
+
+/* Minute rollover pulse */
+.time-tick {
+  animation: time-pulse 0.52s cubic-bezier(0.34, 1.3, 0.64, 1);
+}
+
+@keyframes time-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  35% {
+    transform: scale(1.06);
+    opacity: 0.92;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Unlock entrance */
+@media (prefers-reduced-motion: no-preference) {
+  .screen-inner--enter .widget-bento > .widget {
+    animation: fx-rise 0.52s cubic-bezier(0.25, 0.9, 0.35, 1) backwards;
+  }
+
+  .screen-inner--enter .widget-bento > .widget:nth-child(1) {
+    animation-delay: 0.03s;
+  }
+
+  .screen-inner--enter .widget-bento > .widget:nth-child(2) {
+    animation-delay: 0.08s;
+  }
+
+  .screen-inner--enter .widget-bento > .widget:nth-child(3) {
+    animation-delay: 0.13s;
+  }
+
+  .screen-inner--enter .widget-bento > .widget:nth-child(4) {
+    animation-delay: 0.18s;
+  }
+
+  .screen-inner--enter .widget-bento > .widget:nth-child(5) {
+    animation-delay: 0.23s;
+  }
+
+  .screen-inner--enter .dock-wrap {
+    animation: fx-rise 0.48s cubic-bezier(0.25, 0.9, 0.35, 1) 0.32s backwards;
+  }
+
+  @keyframes fx-rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Bouncier dock */
+.dock-app {
+  transition: transform 0.38s cubic-bezier(0.34, 1.45, 0.64, 1);
+}
+
+.dock-app:active {
+  transition: transform 0.12s ease;
+}
+
+/* Chips: tiny nudge */
+@media (prefers-reduced-motion: no-preference) {
+  .chip:not(:active):hover {
+    transform: translateY(-2px) scale(1.02);
+  }
+}
+
+/* Toast — anchored to #ipad-screen so it layers over the dock pill */
+.ipad-toast {
+  position: absolute;
+  z-index: 50;
+  left: 50%;
+  bottom: clamp(62px, 13vmin, 94px);
+  transform: translate3d(-50%, 12px, 0);
+  max-width: min(90%, 300px);
+  padding: 10px 17px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  text-align: center;
+  color: var(--ink);
+  background: rgba(255, 252, 254, 0.92);
+  border: 1px solid rgba(255, 235, 240, 0.95);
+  border-radius: 999px;
+  box-shadow: 0 8px 28px rgba(74, 63, 69, 0.14);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s cubic-bezier(0.25, 0.9, 0.35, 1);
+}
+
+.ipad-toast--show {
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0);
+}
+
+/* Konami: soft CRT / chroma vibe on the device */
+body.egg-konami .ipad-bezel {
+  animation: konami-bezel 2.8s ease-in-out infinite;
+}
+
+@keyframes konami-bezel {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      0 28px 56px rgba(80, 60, 100, 0.18),
+      0 12px 28px rgba(60, 45, 75, 0.12);
+  }
+  33% {
+    box-shadow:
+      0 0 0 1px rgba(180, 220, 255, 0.25),
+      0 0 42px rgba(130, 180, 255, 0.35),
+      0 28px 56px rgba(80, 60, 100, 0.2),
+      0 12px 28px rgba(60, 45, 75, 0.12);
+  }
+  66% {
+    box-shadow:
+      0 0 0 1px rgba(255, 180, 220, 0.3),
+      0 0 38px rgba(255, 150, 200, 0.3),
+      0 28px 56px rgba(80, 60, 100, 0.2),
+      0 12px 28px rgba(60, 45, 75, 0.12);
+  }
+}
+
+body.egg-konami .wallpaper {
+  animation: konami-hue 10s linear infinite;
+}
+
+@keyframes konami-hue {
+  0% {
+    filter: saturate(1.08) brightness(1.03) hue-rotate(0deg);
+  }
+  100% {
+    filter: saturate(1.14) brightness(1.05) hue-rotate(360deg);
+  }
+}
+
+/* One-time idle shimmer on outer desk */
+@media (prefers-reduced-motion: no-preference) {
+  .desk.desk--shimmer {
+    position: relative;
+  }
+
+  .desk--shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      105deg,
+      transparent 40%,
+      rgba(255, 255, 255, 0.45) 50%,
+      transparent 60%
+    );
+    animation: desk-shimmer-sweep 2.2s ease-out forwards;
+    pointer-events: none;
+  }
+
+  @keyframes desk-shimmer-sweep {
+    0% {
+      transform: translateX(-100%) skewX(-12deg);
+      opacity: 0;
+    }
+    15% {
+      opacity: 0.7;
+    }
+    100% {
+      transform: translateX(100%) skewX(-12deg);
+      opacity: 0;
+    }
+  }
+}
+
+/* Light extras — hover lifts, gentle emoji drift (unlocked only) */
+@media (prefers-reduced-motion: no-preference) {
+  .ipad-screen.is-unlocked .status-emoji {
+    display: inline-block;
+    animation: status-emoji-drift 5.5s ease-in-out infinite;
+  }
+
+  @keyframes status-emoji-drift {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-2px);
+    }
+  }
+
+  .screen-inner .widget.glass {
+    transition:
+      transform 0.3s cubic-bezier(0.25, 0.9, 0.35, 1),
+      box-shadow 0.3s ease;
+  }
+
+  .screen-inner .widget.glass:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      var(--shadow-sm),
+      0 10px 26px rgba(74, 63, 69, 0.09);
+  }
+
+  .glass-dock {
+    transition:
+      box-shadow 0.35s ease,
+      transform 0.35s cubic-bezier(0.34, 1.45, 0.64, 1);
+  }
+
+  .glass-dock:hover {
+    box-shadow:
+      0 6px 28px rgba(74, 63, 69, 0.1),
+      0 2px 8px rgba(74, 63, 69, 0.04);
+    transform: translateY(-1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .time-tick {
+    animation: none;
+  }
+
+  .wallpaper {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  body.egg-konami .ipad-bezel {
+    animation: none;
+  }
+
+  body.egg-konami .wallpaper {
+    animation: none !important;
+  }
+}

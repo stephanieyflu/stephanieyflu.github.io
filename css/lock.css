@@ -70,7 +70,7 @@
   display: block;
   width: 100%;
   text-align: center;
-  font-size: clamp(2.75rem, 9vmin, 4.25rem);
+  font-size: clamp(3rem, 9.5vmin, 4.5rem);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.045em;
@@ -86,7 +86,7 @@
   width: 100%;
   margin: 0;
   text-align: center;
-  font-size: clamp(0.88rem, 2.2vmin, 1.05rem);
+  font-size: clamp(0.94rem, 2.35vmin, 1.12rem);
   font-weight: 500;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
@@ -151,7 +151,7 @@
   margin: 0 auto;
   max-width: 14rem;
   text-align: center;
-  font-size: 0.68rem;
+  font-size: 0.73rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;

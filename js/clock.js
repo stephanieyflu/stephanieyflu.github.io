@@ -1,15 +1,35 @@
 import { DOM_IDS, CLOCK_INTERVAL_MS } from "./config.js";
 import { greetingForHour } from "./greetings.js";
 
+let lastClockMinute = -1;
+
 function setTextAndDatetime(el, text, iso) {
   if (!el) return;
   el.textContent = text;
   el.setAttribute("datetime", iso);
 }
 
+function pulseTimeOnMinuteChange(minute) {
+  if (lastClockMinute !== -1 && minute === lastClockMinute) {
+    return;
+  }
+  if (lastClockMinute !== -1 && minute !== lastClockMinute) {
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      for (const id of [DOM_IDS.clock, DOM_IDS.widgetTime]) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        el.classList.add("time-tick");
+        window.setTimeout(() => el.classList.remove("time-tick"), 520);
+      }
+    }
+  }
+  lastClockMinute = minute;
+}
+
 export function updateClock() {
   const now = new Date();
   const iso = now.toISOString();
+  pulseTimeOnMinuteChange(now.getMinutes());
 
   const time = now.toLocaleTimeString([], {
     hour: "numeric",

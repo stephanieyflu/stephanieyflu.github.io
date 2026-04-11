@@ -14,9 +14,9 @@
 }
 
 .ipad-bezel {
-  width: min(940px, 98vw);
-  padding: 11px;
-  border-radius: 28px;
+  width: min(1080px, 96vw);
+  padding: 12px;
+  border-radius: 30px;
   background: linear-gradient(165deg, #4a454e 0%, #35333a 38%, #252428 100%);
   box-shadow:
     0 0 0 1px rgba(255, 255, 255, 0.12),
@@ -29,8 +29,8 @@
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
-  max-height: min(86vh, 820px);
-  border-radius: 18px;
+  max-height: min(88vh, 900px);
+  border-radius: 20px;
   overflow: hidden;
   isolation: isolate;
   box-shadow:
@@ -65,7 +65,7 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  padding: clamp(10px, 1.8vmin, 16px) clamp(12px, 2.2vmin, 20px) clamp(10px, 1.6vmin, 14px);
+  padding: clamp(11px, 2vmin, 18px) clamp(13px, 2.4vmin, 22px) clamp(11px, 1.8vmin, 16px);
 }
 
 .status-bar {
@@ -73,9 +73,9 @@
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 8px;
-  padding: 0 2px 8px;
+  padding: 0 2px 9px;
   font-weight: 500;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   letter-spacing: 0.03em;
   color: var(--ink-soft);
 }
@@ -87,7 +87,7 @@
 .status-center {
   justify-self: center;
   text-align: center;
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 500;
   white-space: nowrap;
   color: var(--ink);
@@ -108,7 +108,7 @@
 }
 
 .battery {
-  font-size: 0.65rem;
+  font-size: 0.7rem;
 }
 
 .glass {

@@ -4,7 +4,7 @@
 .sparkle-title,
 .now-kicker {
   margin: 0 0 8px;
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -37,22 +37,75 @@
   margin-bottom: 8px;
 }
 
-.hello-widget h1 {
+.hello-widget h1.hello-typewriter {
   margin: 0 0 8px;
-  font-size: clamp(1.1rem, 2.2vmin + 0.5rem, 1.45rem);
+  font-size: clamp(1.22rem, 2.45vmin + 0.52rem, 1.58rem);
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.025em;
   color: var(--ink);
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  min-height: 1.2em;
+}
+
+.hello-typewriter__text {
+  min-width: 0;
+}
+
+.hello-typewriter__caret {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 2px;
+  height: 0.92em;
+  margin-left: 1px;
+  transform: translateY(0.06em);
+  background: var(--ink);
+  opacity: 0.75;
+  border-radius: 1px;
+  animation: hello-caret-blink 1.05s steps(1, end) infinite;
+}
+
+@keyframes hello-caret-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hello-typewriter__caret {
+    animation: none;
+    opacity: 0.85;
+  }
 }
 
 .tagline {
   margin: 0;
-  font-size: clamp(0.72rem, 1vmin + 0.5rem, 0.8125rem);
+  font-size: clamp(0.8rem, 1.15vmin + 0.52rem, 0.9rem);
   line-height: 1.5;
   font-weight: 400;
   color: var(--ink-soft);
   max-width: 34ch;
+}
+
+/* After the name finishes: soft fade-in only (no slide) */
+@media (prefers-reduced-motion: no-preference) {
+  .hello-widget .tagline {
+    opacity: 0;
+    transition: opacity 0.62s ease-out;
+    transition-delay: 0;
+  }
+
+  .hello-widget h1.hello-typewriter--done ~ .tagline {
+    opacity: 1;
+    transition-delay: 0.24s;
+  }
 }
 
 .clock-widget {
@@ -67,7 +120,7 @@
 
 .mini-time {
   display: block;
-  font-size: clamp(1.25rem, 2.8vmin + 0.4rem, 1.65rem);
+  font-size: clamp(1.38rem, 3vmin + 0.42rem, 1.78rem);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.03em;
@@ -78,14 +131,14 @@
 
 .mini-date {
   margin: 0 0 8px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   color: var(--ink-soft);
 }
 
 .clock-sub {
   margin: 0;
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   font-weight: 400;
   color: var(--accent);
   letter-spacing: 0.01em;
@@ -130,7 +183,7 @@
   display: inline-block;
   padding: 5px 11px;
   border-radius: 999px;
-  font-size: 0.65rem;
+  font-size: 0.7rem;
   font-weight: 500;
   color: var(--ink);
   text-decoration: none;
