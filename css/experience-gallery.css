@@ -34,6 +34,16 @@
   flex-direction: column;
   align-items: center;
   gap: 4px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.exp-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 10px;
 }
 
 .exp-card__frame {
