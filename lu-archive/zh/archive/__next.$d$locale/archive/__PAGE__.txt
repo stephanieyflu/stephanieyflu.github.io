@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/lu-archive/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/lu-archive/_next/static/chunks/2cuksdlciaq88.js"
+c:"/lu-archive/_next/static/chunks/0pfyuxl2gacyj.js"
+d:"/lu-archive/_next/static/chunks/27ztj37nlrr38.js"
+e:"/lu-archive/_next/static/chunks/3h7drpupcg4ti.js"
+f:I[26639,["$4","$b","$c","$d","$e"],"SampleBanner"]
+10:I[77105,["$4","$b","$c","$d","$e"],"default"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"page-shell","children":[["$","div",null,{"className":"red-thread"}],["$","p",null,{"className":"editorial-kicker mt-6","children":"平面浏览"}],["$","h1",null,{"className":"font-chinese mt-4 text-5xl","children":"档案"}],["$","p",null,{"className":"caption mt-4 max-w-2xl","children":"不必进入三维庭院，也可以按房间阅读这座家族博物馆。"}],["$","div",null,{"className":"mt-6","children":["$","$Lf",null,{}]}],["$","$L10",null,{"href":"/zh/courtyard","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"btn-ink mt-8 inline-flex","children":"进入庭院"}],["$","div",null,{"className":"mt-12 space-y-0","children":[["$","article","路上人",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"路上人"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"在庭中展开家族关系。"}],["$","$L10",null,{"href":"/zh/archive/constellation","localeCookie":"$a:0:1:d:r:props:children:0:props:children:5:props:localeCookie","className":"mt-4 inline-block text-vermilion","children":"路上人"}]]}]]}],["$","article","沿路拾忆",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"沿路拾忆"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"照片、信件与成册的记忆。"}],["$","$L10",null,{"href":"/zh/archive/photos","localeCookie":"$a:0:1:d:r:props:children:0:props:children:5:props:localeCookie","className":"mt-4 inline-block text-vermilion","children":"沿路拾忆"}]]}]]}],["$","article","未完的路",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"未完的路"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"族谱、疑问与证据。"}],["$","$L10",null,{"href":"/zh/archive/study","localeCookie":"$a:0:1:d:r:props:children:0:props:children:5:props:localeCookie","className":"mt-4 inline-block text-vermilion","children":"未完的路"}]]}]]}],["$","article","故乡之路",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"故乡之路"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"祖籍、村落与日后的地理世界。"}],["$","$L10",null,{"href":"/zh/archive/places","localeCookie":"$a:0:1:d:r:props:children:0:props:children:5:props:localeCookie","className":"mt-4 inline-block text-vermilion","children":"故乡之路"}]]}]]}],["$","article","家人的声音",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"家人的声音"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"口述与录音将在后续放入茶房。"}],["$","p",null,{"className":"caption mt-4","children":"尚未开放"}]]}]]}],["$","article","家里的味道",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"家里的味道"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"食谱与日常将在后续放入厨房。"}],["$","p",null,{"className":"caption mt-4","children":"尚未开放"}]]}]]}],["$","article","一个人的故事",{"className":"grid gap-3 border-t border-[var(--line)] py-8 md:grid-cols-[0.7fr_1.3fr]","children":[["$","h2",null,{"className":"font-chinese text-3xl","children":"一个人的故事"}],["$","div",null,{"children":[["$","p",null,{"className":"caption","children":"从家族图或人物页进入个人小展。"}],["$","$L10",null,{"href":"/zh/archive/constellation","localeCookie":"$a:0:1:d:r:props:children:0:props:children:5:props:localeCookie","className":"mt-4 inline-block text-vermilion","children":"一个人的故事"}]]}]]}]]}]]}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/3h7drpupcg4ti.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"archive","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L19","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"HN4gtoUUeiSK4nPjeFzyZ"}
+13:null
+1b:true
+9:300
+9:C
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

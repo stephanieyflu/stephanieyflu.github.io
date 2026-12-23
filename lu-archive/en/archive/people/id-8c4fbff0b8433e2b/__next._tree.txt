@@ -1,0 +1,13 @@
+:HL["/lu-archive/_next/static/chunks/3uyi2l4s82sft.css","style"]
+:HL["/lu-archive/_next/static/chunks/3j4pfujffho2-.css","style"]
+:HL["/lu-archive/_next/static/chunks/0uicbqz76n-x2.css","style"]
+:HL["/lu-archive/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/lu-archive/_next/static/media/6d781941a62a4592-s.p.384qhh3n5pf8p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/lu-archive/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/lu-archive/_next/static/media/dda1c1a49a80b437-s.p.28uqmbric7ahc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"personId","t":"d","k":"id-8c4fbff0b8433e2b","s":[]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"people","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"archive","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["api"]},"h":32,"c":"$Q2"}]]
+0:{"b":"HN4gtoUUeiSK4nPjeFzyZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

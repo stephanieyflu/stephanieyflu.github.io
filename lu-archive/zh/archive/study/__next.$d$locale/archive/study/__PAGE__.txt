@@ -1,0 +1,34 @@
+3:"$Sreact.fragment"
+4:"/lu-archive/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/lu-archive/_next/static/chunks/2cuksdlciaq88.js"
+e:"/lu-archive/_next/static/chunks/0pfyuxl2gacyj.js"
+f:"/lu-archive/_next/static/chunks/27ztj37nlrr38.js"
+10:"/lu-archive/_next/static/chunks/411dpjtta49f1.js"
+11:I[77105,["$4","$d","$e","$f","$10"],"default"]
+12:I[26639,["$4","$d","$e","$f","$10"],"SampleBanner"]
+13:I[43311,["$4","$d","$e","$f","$10"],"StudyRoom"]
+14:I[97367,["$4"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$4"],"$1a"]
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"page-shell","children":[["$","div",null,{"className":"red-thread"}],["$","$L11",null,{"href":"/zh/courtyard","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"caption mt-6 inline-block","children":"回到庭院"}],["$","h1",null,{"className":"font-chinese mt-4 text-5xl","children":"未完的路"}],["$","p",null,{"className":"caption mt-3","children":"查考与证据"}],["$","div",null,{"className":"mt-6","children":["$","$L12",null,{}]}],["$","div",null,{"className":"mt-10","children":["$","$L13",null,{}]}]]}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/411dpjtta49f1.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$9"}}]]
+a:[["children",{"s":"study","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"archive","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1c","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"HN4gtoUUeiSK4nPjeFzyZ"}
+16:null
+1e:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+17:"$undefined"
