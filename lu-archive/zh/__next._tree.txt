@@ -8,4 +8,4 @@
 :HL["/lu-archive/_next/static/media/dda1c1a49a80b437-s.p.28uqmbric7ahc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
-0:{"b":"YVGrjfggf18KVtj4ALRKZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"o-POmCE2JhzrhwND0vbDo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
