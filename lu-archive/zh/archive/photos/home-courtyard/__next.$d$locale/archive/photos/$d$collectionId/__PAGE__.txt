@@ -2,12 +2,12 @@
 4:"/lu-archive/_next/static/chunks/12zzghlqdi8c5.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-f:"/lu-archive/_next/static/chunks/0y-nyjn69tg-n.js"
+f:"/lu-archive/_next/static/chunks/1ymwqu3_558ig.js"
 10:"/lu-archive/_next/static/chunks/0pfyuxl2gacyj.js"
-11:"/lu-archive/_next/static/chunks/27ztj37nlrr38.js"
-12:"/lu-archive/_next/static/chunks/0xq9uvhsmctdi.js"
-13:"ScrapbookCollection"
-14:I[81838,["$4","$f","$10","$11","$12"],"$13"]
+11:"/lu-archive/_next/static/chunks/3ybr5qq9fuggw.js"
+12:"/lu-archive/_next/static/chunks/2kp2nv-xuibyr.js"
+13:"/lu-archive/_next/static/chunks/1l0-jq-_9mjs3.js"
+14:I[78083,["$4","$f","$10","$11","$12","$13"],"AlbumRoom"]
 15:I[97367,["$4"],"OutletBoundary"]
 16:"$Sreact.suspense"
 19:"ViewportBoundary"
@@ -18,12 +18,12 @@ f:"/lu-archive/_next/static/chunks/0y-nyjn69tg-n.js"
 8:X
 8:C
 9:X
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"page-shell","children":[["$","div",null,{"className":"red-thread"}],["$","div",null,{"className":"mt-8","children":["$","$L14",null,{"collectionId":"home-courtyard"}]}]]}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/0xq9uvhsmctdi.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$9"}}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"chapter":"home-courtyard"}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/2kp2nv-xuibyr.js","async":true}],["$","script","script-1",{"src":"/lu-archive/_next/static/chunks/1l0-jq-_9mjs3.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$9"}}]]
 c:[["children",{"s":{"n":"collectionId","t":"d","k":"home-courtyard","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
 a:[["children",{"s":"photos","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"archive","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1d","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"WTt8zFaYHB2-UOM-RKe5X"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1d","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"YVGrjfggf18KVtj4ALRKZ"}
 17:null
 1f:true
 9:300

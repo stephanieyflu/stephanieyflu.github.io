@@ -1,0 +1,25 @@
+3:"$Sreact.fragment"
+4:"/lu-archive/_next/static/chunks/12zzghlqdi8c5.js"
+5:"/lu-archive/_next/static/chunks/1ymwqu3_558ig.js"
+6:"/lu-archive/_next/static/chunks/0pfyuxl2gacyj.js"
+7:"/lu-archive/_next/static/chunks/3ybr5qq9fuggw.js"
+8:"/lu-archive/_next/static/chunks/1823xd8o_d4i1.js"
+9:"/lu-archive/_next/static/chunks/1l0-jq-_9mjs3.js"
+a:I[63524,["$4","$5","$6","$7","$8","$9"],"World"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$4"],"$12"]
+14:I[27201,["$4"],"IconMark"]
+f:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","$La",null,{"start":"arrive"}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/1823xd8o_d4i1.js","async":true}],["$","script","script-1",{"src":"/lu-archive/_next/static/chunks/1l0-jq-_9mjs3.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$f"}}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L14","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$f"}},"u":"$@16","b":"YVGrjfggf18KVtj4ALRKZ"}
+d:null
+16:true
+f:300
+f:C
+15:"$undefined"
+e:"$undefined"

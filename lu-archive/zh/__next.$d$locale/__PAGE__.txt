@@ -1,26 +1,25 @@
 3:"$Sreact.fragment"
 4:"/lu-archive/_next/static/chunks/12zzghlqdi8c5.js"
-5:"/lu-archive/_next/static/chunks/0y-nyjn69tg-n.js"
+5:"/lu-archive/_next/static/chunks/1ymwqu3_558ig.js"
 6:"/lu-archive/_next/static/chunks/0pfyuxl2gacyj.js"
-7:"/lu-archive/_next/static/chunks/27ztj37nlrr38.js"
-8:"/lu-archive/_next/static/chunks/04vrdteorqvs7.js"
-9:I[77105,["$4","$5","$6","$7","$8"],"default"]
-a:I[26639,["$4","$5","$6","$7","$8"],"SampleBanner"]
-b:I[27734,["$4","$5","$6","$7","$8"],"HeroCourtyard"]
-c:I[97367,["$4"],"OutletBoundary"]
-d:"$Sreact.suspense"
-11:"ViewportBoundary"
-12:I[97367,["$4"],"$11"]
-13:"MetadataBoundary"
-14:I[97367,["$4"],"$13"]
-15:I[27201,["$4"],"IconMark"]
-10:X
-2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"page-shell","children":[["$","div",null,{"className":"red-thread"}],["$","section",null,{"className":"grid min-h-[88vh] items-stretch gap-8 py-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]","children":[["$","div",null,{"className":"flex flex-col justify-center py-8","children":[["$","p",null,{"className":"editorial-kicker","children":"Shanxi · Lu"}],["$","h1",null,{"className":"font-chinese mt-5 text-6xl leading-none tracking-[0.18em] md:text-8xl","children":"来时路"}],["$","p",null,{"className":"font-english mt-4 text-3xl italic text-wood md:text-4xl","children":"The Road We Came From"}],["$","p",null,{"className":"font-chinese mt-8 max-w-md text-xl leading-9","children":"每一段来路，都值得被记住。"}],["$","p",null,{"className":"font-english mt-2 max-w-md text-xl italic text-ink/70","children":"Every journey deserves to be remembered."}],["$","p",null,{"className":"caption mt-6 max-w-lg","children":"一座象征性的晋地庭院，收藏着尚未写完的家族故事。庭院之外，是故乡、迁徙与仍待查考的来路。"}],["$","div",null,{"className":"mt-8 flex flex-wrap gap-3","children":[["$","$L9",null,{"href":"/zh/courtyard","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"btn-ink","children":"进入庭院"}],["$","$L9",null,{"href":"/zh/archive","localeCookie":"$2:0:1:d:r:props:children:0:props:children:1:props:children:0:props:children:6:props:children:0:props:localeCookie","className":"btn-ghost","children":"浏览档案"}]]}],["$","div",null,{"className":"mt-8","children":["$","$La",null,{}]}]]}],["$","$Lb",null,{}]]}],["$","section",null,{"className":"grid gap-10 border-t border-[var(--line)] py-16 md:grid-cols-[0.8fr_1.2fr]","children":[["$","div",null,{"children":[["$","p",null,{"className":"editorial-kicker","children":"两处来处"}],["$","h2",null,{"className":"font-chinese mt-4 text-4xl md:text-5xl","children":"从清徐到南燕竹"}]]}],["$","div",null,{"className":"grid gap-10 md:grid-cols-2","children":[["$","article",null,{"children":[["$","p",null,{"className":"caption","children":"父系祖籍"}],["$","p",null,{"className":"font-chinese mt-3 text-2xl leading-10","children":"清徐县，太原市，山西省"}]]}],["$","article",null,{"children":[["$","p",null,{"className":"caption","children":"母系祖籍"}],["$","p",null,{"className":"font-chinese mt-3 text-2xl leading-10","children":"南燕竹，寿阳县，晋中市，山西省"}]]}]]}]]}],["$","section",null,{"className":"grid gap-10 border-t border-[var(--line)] py-16 md:grid-cols-[1.1fr_0.9fr]","children":[["$","div",null,{"children":[["$","p",null,{"className":"editorial-kicker","children":"拾忆"}],["$","h2",null,{"className":"font-chinese mt-4 text-4xl","children":"尚未展开的相册"}],["$","p",null,{"className":"caption mt-5 max-w-xl","children":"这里先放下标明为演示的空位。真实的照片、信件与口述，将由家人自己放进院子。"}],["$","$L9",null,{"href":"/zh/archive/photos","localeCookie":"$2:0:1:d:r:props:children:0:props:children:1:props:children:0:props:children:6:props:children:0:props:localeCookie","className":"btn-ghost mt-8 inline-flex","children":"走进沿路拾忆"}]]}],["$","div",null,{"className":"grid grid-cols-2 gap-4","children":[["$","div",null,{"className":"photo-mount rotate-[-2deg]","children":["$","div",null,{"className":"flex aspect-[4/5] items-end bg-parchment p-4","children":["$","p",null,{"className":"caption","children":"尚未展开的相册"}]}]}],["$","div",null,{"className":"photo-mount mt-10 rotate-[1.5deg]","children":["$","div",null,{"className":"flex aspect-[4/5] items-end bg-[#e4d7c3] p-4","children":["$","p",null,{"className":"caption","children":"未完"}]}]}]]}]]}],["$","section",null,{"className":"border-t border-[var(--line)] py-16","children":[["$","p",null,{"className":"editorial-kicker","children":"未完"}],["$","h2",null,{"className":"font-chinese mt-4 max-w-3xl text-4xl md:text-5xl","children":"这是一部仍在书写的档案"}],["$","p",null,{"className":"caption mt-5 max-w-2xl","children":"已知的留下姓名与关系，未知的也留在原处。不确定，本身就是档案的一部分。"}],["$","$L9",null,{"href":"/zh/archive/places","localeCookie":"$2:0:1:d:r:props:children:0:props:children:1:props:children:0:props:children:6:props:children:0:props:localeCookie","className":"btn-ink mt-8 inline-flex","children":"查看故乡之路"}]]}]]}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/04vrdteorqvs7.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$10"}}]]
+7:"/lu-archive/_next/static/chunks/3ybr5qq9fuggw.js"
+8:"/lu-archive/_next/static/chunks/1823xd8o_d4i1.js"
+9:"/lu-archive/_next/static/chunks/1l0-jq-_9mjs3.js"
+a:I[63524,["$4","$5","$6","$7","$8","$9"],"World"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$4"],"$12"]
+14:I[27201,["$4"],"IconMark"]
+f:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","$La",null,{"start":"arrive"}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/1823xd8o_d4i1.js","async":true}],["$","script","script-1",{"src":"/lu-archive/_next/static/chunks/1l0-jq-_9mjs3.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$f"}}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L15","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$10"}},"u":"$@17","b":"WTt8zFaYHB2-UOM-RKe5X"}
-e:null
-17:true
-10:300
-10:C
-16:"$undefined"
-f:"$undefined"
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L14","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$f"}},"u":"$@16","b":"YVGrjfggf18KVtj4ALRKZ"}
+d:null
+16:true
+f:300
+f:C
+15:"$undefined"
+e:"$undefined"

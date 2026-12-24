@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/lu-archive/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/lu-archive/_next/static/chunks/1ymwqu3_558ig.js"
+c:"/lu-archive/_next/static/chunks/0pfyuxl2gacyj.js"
+d:"/lu-archive/_next/static/chunks/3ybr5qq9fuggw.js"
+e:"/lu-archive/_next/static/chunks/3h7drpupcg4ti.js"
+f:I[77105,["$4","$b","$c","$d","$e"],"default"]
+10:I[26639,["$4","$b","$c","$d","$e"],"SampleBanner"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:[["$","source",null,{"media":"(max-aspect-ratio: 4/5)","srcSet":"/lu-archive/world/view-court-tall.webp"}],["$","img",null,{"src":"/lu-archive/world/view-court.webp","alt":"","fetchPriority":"high","draggable":false}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"page-shell lg:grid lg:grid-cols-[1.15fr_1fr] lg:gap-16","children":[["$","div",null,{"className":"red-thread"}],["$","div",null,{"children":[["$","h1",null,{"className":"font-chinese mt-8 text-5xl md:text-6xl","children":"档案"}],["$","ul",null,{"className":"mt-10","children":[["$","li","/archive/photos",{"className":"border-t border-[var(--line)]","children":["$","$Lf",null,{"href":"/zh/archive/photos","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"group grid gap-2 py-7 md:grid-cols-[1fr_1.2fr] md:items-baseline","children":[["$","span",null,{"className":"font-chinese text-3xl transition-colors group-hover:text-vermilion","children":"家庭相册"}],["$","span",null,{"className":"text-lg","children":"照片、信件，和写下来的记忆。"}]]}]}],["$","li","/archive/constellation",{"className":"border-t border-[var(--line)]","children":["$","$Lf",null,{"href":"/zh/archive/constellation","localeCookie":"$a:0:1:d:r:props:children:0:props:children:1:props:children:1:props:children:0:props:children:props:localeCookie","className":"group grid gap-2 py-7 md:grid-cols-[1fr_1.2fr] md:items-baseline","children":[["$","span",null,{"className":"font-chinese text-3xl transition-colors group-hover:text-vermilion","children":"路上人"}],["$","span",null,{"className":"text-lg","children":"家族图谱，每位家人都有自己的一页。"}]]}]}],["$","li","/archive/study",{"className":"border-t border-[var(--line)]","children":["$","$Lf",null,{"href":"/zh/archive/study","localeCookie":"$a:0:1:d:r:props:children:0:props:children:1:props:children:1:props:children:0:props:children:props:localeCookie","className":"group grid gap-2 py-7 md:grid-cols-[1fr_1.2fr] md:items-baseline","children":[["$","span",null,{"className":"font-chinese text-3xl transition-colors group-hover:text-vermilion","children":"未完的路"}],["$","span",null,{"className":"text-lg","children":"待考的问题、出处与证据。"}]]}]}],["$","li","/archive/places",{"className":"border-t border-[var(--line)]","children":["$","$Lf",null,{"href":"/zh/archive/places","localeCookie":"$a:0:1:d:r:props:children:0:props:children:1:props:children:1:props:children:0:props:children:props:localeCookie","className":"group grid gap-2 py-7 md:grid-cols-[1fr_1.2fr] md:items-baseline","children":[["$","span",null,{"className":"font-chinese text-3xl transition-colors group-hover:text-vermilion","children":"故乡之路"}],["$","span",null,{"className":"text-lg","children":"两边的家，各自从哪里来。"}]]}]}],["$","li","/edit",{"className":"border-t border-[var(--line)]","children":["$","$Lf",null,{"href":"/zh/edit","localeCookie":"$a:0:1:d:r:props:children:0:props:children:1:props:children:1:props:children:0:props:children:props:localeCookie","className":"group grid gap-2 py-7 md:grid-cols-[1fr_1.2fr] md:items-baseline","children":[["$","span",null,{"className":"font-chinese text-3xl transition-colors group-hover:text-vermilion","children":"整理档案"}],["$","span",null,{"className":"text-lg","children":"改正姓名，添加家人，保存或载入副本。"}]]}]}]]}],["$","div",null,{"className":"mt-10","children":["$","$L10",null,{}]}]]}],["$","div",null,{"className":"relative mt-8 hidden min-h-[70vh] overflow-hidden lg:block","aria-hidden":true,"children":["$","picture",null,{"className":"poster [&>img]:object-[42%_50%]","children":"$11"}]}]]}],[["$","script","script-0",{"src":"/lu-archive/_next/static/chunks/3h7drpupcg4ti.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":"archive","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":["api"]},"h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"来时路"}],["$","meta","1",{"name":"description","content":"一座收藏家族记忆的数字庭院。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/lu-archive/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1a","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"YVGrjfggf18KVtj4ALRKZ"}
+14:null
+1c:true
+9:300
+9:C
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"
